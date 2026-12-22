@@ -11,7 +11,6 @@ const DOB="4/05/1992"
             <p>My name is : {name}</p>
             <p>My age is :  {age}</p>
             <p>My dob is  : {DOB}</p>
-
             </div>
     )
 

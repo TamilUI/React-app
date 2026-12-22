@@ -8,8 +8,8 @@ import './App.css';
 // import { Register } from './learning/Register';
 // import { Usestate} from './learning/Usestate';
 // import { Ueffect } from './learning/Ueffect';
-import { Nave } from './learning/nave';
-import SignupForm from './learning/SignupForm';
+// import { Nave } from './learning/nave';
+// import SignupForm from './learning/SignupForm';
 import Headers from './React-tuto/Headers';
 import Usecards from './React-tuto/Usercard';
 import Usestates from './React-tuto/Usestatets';
@@ -22,6 +22,7 @@ function App() {
    <Headers/>
    <Usecards name="Tamil" age={22} Dob={"14/05/1992"}/>
    <Usestates/> 
+  
      </>
 
   );
