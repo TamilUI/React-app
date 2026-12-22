@@ -1,0 +1,15 @@
+.Apps h2{
+  color: red;
+}
+
+.code{
+  color: red;
+}
+.student th{
+  border: 1px solid black;
+  padding: 10px;
+}
+.student td{
+  border: 1px solid black;
+  padding: 10px;
+}
