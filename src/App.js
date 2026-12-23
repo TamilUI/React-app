@@ -13,16 +13,28 @@ import './App.css';
 import Headers from './React-tuto/Headers';
 import Usecards from './React-tuto/Usercard';
 import Usestates from './React-tuto/Usestatets';
+import Useeft from './React-tuto/Useefct';
+import Showhide from './React-tuto/Showhide';
+import Popu from './React-tuto/Popup';
+import Usecontect from './React-tuto/Usecontext';
+import Component2 from './React-tuto/Component2';
+import {DataContext } from "./React-tuto/DataContext";
+import AutoFocusInput from './React-tuto/UseRef ';
 
-
+import AppRoutes from './AppRoutes';
 
 function App() {
   return (
     <>
-   <Headers/>
+   {/* <Headers/>
    <Usecards name="Tamil" age={22} Dob={"14/05/1992"}/>
-   <Usestates/> 
-  
+   <Usestates/>  */}
+   {/* <Useeft/> */}
+   {/* <Showhide/> 
+   <Popu/>
+   <Usecontect/> */}
+   {/* <Component2/> */}
+    <AppRoutes /> 
      </>
 
   );

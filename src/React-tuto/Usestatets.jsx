@@ -1,6 +1,6 @@
-import {useState } from 'react';
+import {useState,useEffect } from 'react';
 function Myusestate  (){
-
+console.log("load main fucntion")
     const [count,setCount] = useState (0);
     const [name, setName]=useState ("");
 
@@ -34,6 +34,7 @@ function Myusestate  (){
             <button onClick={handleChangename}> Change data</button>
 
              <Fruites/>
+           
        
        
         </div>
@@ -98,6 +99,9 @@ return(
 )
 
 }
+
+
+
 
 export default Myusestate ;
 
