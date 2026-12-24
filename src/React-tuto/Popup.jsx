@@ -3,7 +3,8 @@ import { DataContext } from "./DataContext";
 
 function Popu() {
  const receivedData = useContext(DataContext);
-    const [popup, setPopup]=useState(false)
+    
+ const [popup, setPopup]=useState(false)
 
 
 
@@ -30,7 +31,7 @@ return(
 
     {popup &&(
         <div style={{ border: "1px solid black", padding: "15px", marginTop: "10px" }}>
-          <p>இது உங்கள் Popup மெசேஜ்!</p>
+          <p>this is popup window</p>
           <button onClick={closewindow}>Close</button>
         </div>
     )}
