@@ -2,7 +2,7 @@ import {createSlice} from '@reduxjs/toolkit';
 
 const appleSlice = createSlice({
 
-name:"fridge",
+name:"FRIDGE",
 initialState:{apples:5},
 reducers:{
     addApple:(state)=>{
